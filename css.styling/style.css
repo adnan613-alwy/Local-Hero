@@ -1,0 +1,8 @@
+/* this is the external file that contain our stylr*/
+body{
+    color: #0e1b85;
+    background-color: #024102;
+    padding: 10px;
+    border-radius:5px ;
+    font-style: italic;
+}

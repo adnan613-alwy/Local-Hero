@@ -1,0 +1,53 @@
+boby {
+    font-family: Arial,  sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    color: #333;
+}
+header {
+    background-color: #222;
+    color: white; 
+    padding: 20px;
+    text-align: center;
+}
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+nav a {
+    background: white;
+    text-decoration: none;
+    margin: 015px;
+    font-weight: bold;
+}
+nav a:hover {
+    color: #000adb5;
+}
+section {
+    padding: 40px;
+    max-width: 1000px;
+    margin: none;
+}
+.about .project .contact {margin-bottom: 50px;}
+project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(25px,1fr));
+    gap: 25px;
+}
+project-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px rgba(0,0,0,1);
+    transition: transform 0.3s;
+}
+project-card:hover {
+    transform: scale(1.05s);
+}
+footer {
+    background: #222;
+    color: wheat;
+    text-align: center;
+    padding: 15px;
+}

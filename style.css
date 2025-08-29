@@ -1,0 +1,42 @@
+body {
+    margin:0;
+    font font-family: Arial,sans-serif;
+}
+
+/*Navbar container*/
+nav {
+    background: rgba(0, 0, 0, 0.63);
+    padding: 10px;
+}
+ 
+/*link inside the menu*/
+ nav a {
+    display: black;
+    color: white;
+    text-decoration: none; 
+    padding: 10px;
+ }
+
+ nav a:hover {
+    background: #444;
+ }
+
+ /* Button style */
+ button {
+    background: #444;
+    color: aqua;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+ }
+
+ /* collapsibble menu (hidden by default) */
+ #menu {
+    display: none;
+ }
+
+ /* show menu when "show" clas is added */
+ #menu.show {
+    display: block;
+ }
