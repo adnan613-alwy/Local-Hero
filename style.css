@@ -20,7 +20,17 @@ nav {
  nav a:hover {
     background: #444;
  }
-
+ .slide {
+   opacity: 0;
+   transform: translate(-100);
+   animation: slidein 2s forwards;
+ }
+ small image{
+   small image{
+     width: 20px;
+     height: 20px;
+   }
+}
  /* Button style */
  button {
     background: #444;
@@ -40,3 +50,10 @@ nav {
  #menu.show {
     display: block;
  }
+ footer {
+    background: #444;
+    color: white;
+    text-align: center;
+    font-size: large;
+    padding: 15px;
+}

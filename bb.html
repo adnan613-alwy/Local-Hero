@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Local Hero</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f4;
+      color: #333;
+    }
+
+    header, main, footer {
+      padding: 20px;
+      text-align: center;
+    }
+
+    header {
+      background: #2c3e50;
+      color: white;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    nav ul li {
+      display: inline;
+      margin: 0 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* Slide Animation */
+    .slide {
+      opacity: 0;
+      transform: translateX(-100%);
+      animation: slideIn 2s forwards;
+    }
+
+    @keyframes slideIn {
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    article, aside {
+      background: white;
+      margin: 20px auto;
+      padding: 20px;
+      max-width: 600px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      background: #2c3e50;
+      color: white;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Local Hero: Amina the Teacher</h1>
+    <nav>
+      <ul>
+        <li><a href="#story">Story</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#legacy">Legacy</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Hero Story -->
+    <article id="story" class="slide">
+      <h2>Her Story</h2>
+      <p>Amina, a village teacher, devoted her life to ensuring every child could read and write. 
+         Even without classrooms, she taught children under trees, inspiring hope in her community.</p>
+    </article>
+
+    <!-- Achievements -->
+    <article id="achievements" class="slide" style="animation-delay: 1s;">
+      <h2>Achievements</h2>
+      <ul>
+        <li>Founded the first free school in her village.</li>
+        <li>Taught over 1,000 children to read and write.</li>
+        <li>Inspired many students to become educators.</li>
+      </ul>
+    </article>
+
+    <!-- Legacy -->
+    <aside id="legacy" class="slide" style="animation-delay: 2s;">
+      <h2>Legacy</h2>
+      <p>Her work lives on through her students, who now run schools across nearby villages. 
+         She remains a true inspiration for generations to come.</p>
+    </aside>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Local Heroes Project | Contact: heroes@community.org</p>
+  </footer>
+
+</body>
+</html>
